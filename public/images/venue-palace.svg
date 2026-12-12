@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7E4DC"/>
+      <stop offset="55%" stop-color="#FAF0E4"/>
+      <stop offset="100%" stop-color="#FFFDF9"/>
+    </linearGradient>
+    <linearGradient id="palace" x1="0" y1="200" x2="0" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#EFE3D3"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1200" y2="750" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E5C787"/>
+      <stop offset="50%" stop-color="#C5A059"/>
+      <stop offset="100%" stop-color="#9E7B3B"/>
+    </linearGradient>
+    <radialGradient id="lanternGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFE8A3" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FFE8A3" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#sky)"/>
+  <!-- Warm Sun/Dusk Halo -->
+  <circle cx="600" cy="240" r="220" fill="#F2D7D9" opacity="0.45"/>
+
+  <!-- Kerala Coconut Palms (Background Left & Right) -->
+  <g stroke="#7C927F" stroke-width="5" stroke-linecap="round" opacity="0.65">
+    <path d="M120 620 Q145 430 105 260" fill="none" stroke="#8C7A6B" stroke-width="10"/>
+    <path d="M105 260 Q45 235 15 275 M105 260 Q65 205 30 215 M105 260 Q120 195 165 220 M105 260 Q165 235 195 280"/>
+    <path d="M1085 620 Q1055 430 1095 250" fill="none" stroke="#8C7A6B" stroke-width="10"/>
+    <path d="M1095 250 Q1155 225 1185 265 M1095 250 Q1135 195 1170 205 M1095 250 Q1080 185 1035 210 M1095 250 Q1035 225 1005 270"/>
+  </g>
+
+  <!-- Malabar Heritage Pavilion -->
+  <rect x="190" y="250" width="820" height="360" rx="8" fill="url(#palace)" stroke="#DFCEB9" stroke-width="2"/>
+  <!-- Roof Dome & Finials -->
+  <path d="M470 250 C470 165 540 130 600 105 C660 130 730 165 730 250 Z" fill="#F7EFE4" stroke="url(#gold)" stroke-width="2.5"/>
+  <line x1="600" y1="68" x2="600" y2="105" stroke="url(#gold)" stroke-width="3"/>
+  <circle cx="600" cy="75" r="7" fill="#D4AF37"/>
+
+  <!-- Three Grand Islamic Arches -->
+  <g fill="#E9D6C3" stroke="url(#gold)" stroke-width="2.5">
+    <path d="M250 610 V390 C250 325 305 285 350 265 C395 285 450 325 450 390 V610 Z"/>
+    <path d="M485 610 V375 C485 300 545 255 600 230 C655 255 715 300 715 375 V610 Z" fill="#DFC6AF"/>
+    <path d="M750 610 V390 C750 325 805 285 850 265 C895 285 950 325 950 390 V610 Z"/>
+  </g>
+
+  <!-- Glowing Brass Lanterns in Arches -->
+  <circle cx="350" cy="365" r="45" fill="url(#lanternGlow)"/>
+  <circle cx="600" cy="340" r="65" fill="url(#lanternGlow)"/>
+  <circle cx="850" cy="365" r="45" fill="url(#lanternGlow)"/>
+  <line x1="350" y1="265" x2="350" y2="345" stroke="url(#gold)" stroke-width="1.5"/>
+  <path d="M338 345 H362 L367 372 L350 388 L333 372 Z" fill="#FFE7A0" stroke="url(#gold)" stroke-width="1.5"/>
+  <line x1="600" y1="230" x2="600" y2="318" stroke="url(#gold)" stroke-width="2"/>
+  <path d="M582 318 H618 L625 352 L600 374 L575 352 Z" fill="#FFE7A0" stroke="url(#gold)" stroke-width="1.8"/>
+  <line x1="850" y1="265" x2="850" y2="345" stroke="url(#gold)" stroke-width="1.5"/>
+  <path d="M838 345 H862 L867 372 L850 388 L833 372 Z" fill="#FFE7A0" stroke="url(#gold)" stroke-width="1.5"/>
+
+  <!-- Floral Arch Garlands -->
+  <g opacity="0.92">
+    <path d="M485 375 C515 315 560 265 600 245 C640 265 685 315 715 375" stroke="#7C927F" stroke-width="8" fill="none"/>
+    <circle cx="515" cy="325" r="14" fill="#F2D7D9"/><circle cx="545" cy="292" r="15" fill="#E8B4BC"/>
+    <circle cx="575" cy="265" r="14" fill="#D8A1A8"/><circle cx="600" cy="252" r="17" fill="#C07A84"/>
+    <circle cx="625" cy="265" r="14" fill="#F2D7D9"/><circle cx="655" cy="292" r="15" fill="#D8A1A8"/>
+    <circle cx="685" cy="325" r="14" fill="#E8B4BC"/>
+  </g>
+
+  <!-- Courtyard Reflection Pool & Marble Steps -->
+  <rect x="130" y="610" width="940" height="24" fill="#EADCCF"/>
+  <rect x="90" y="634" width="1020" height="116" fill="#F6EFE6"/>
+  <rect x="340" y="655" width="520" height="62" rx="31" fill="#E5EFF0" stroke="url(#gold)" stroke-width="1.5"/>
+  <!-- Floating Rose Petals on Pool -->
+  <circle cx="430" cy="685" r="6" fill="#E8B4BC"/><circle cx="520" cy="675" r="5" fill="#D8A1A8"/>
+  <circle cx="620" cy="692" r="7" fill="#F2D7D9"/><circle cx="715" cy="680" r="5" fill="#C07A84"/>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#F5EBE0"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="900" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F0D79A"/>
+      <stop offset="50%" stop-color="#C5A059"/>
+      <stop offset="100%" stop-color="#9A732E"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="900" fill="url(#bg)"/>
+  <!-- Deckle-Edge Cotton Paper Invitation Flatlay -->
+  <rect x="210" y="160" width="480" height="580" rx="4" transform="rotate(-4 450 450)" fill="#FFFDF9" stroke="#E5D7C6" stroke-width="2"/>
+  <rect x="235" y="185" width="430" height="530" rx="2" transform="rotate(-4 450 450)" stroke="url(#gold)" stroke-width="1.5" fill="none"/>
+  <!-- Champagne Gold Wax Seal -->
+  <circle cx="445" cy="495" r="48" fill="url(#gold)"/>
+  <circle cx="445" cy="495" r="36" stroke="#FFFDF9" stroke-width="1.5" opacity="0.7" fill="none"/>
+  <!-- Interlocking Gold Wedding Bands -->
+  <circle cx="425" cy="340" r="46" stroke="url(#gold)" stroke-width="11" fill="none"/>
+  <circle cx="485" cy="345" r="46" stroke="url(#gold)" stroke-width="11" fill="none"/>
+  <!-- Garden Roses & Sage Olive Sprigs -->
+  <ellipse cx="255" cy="240" rx="58" ry="20" transform="rotate(-35 255 240)" fill="#9CAF9E" opacity="0.75"/>
+  <ellipse cx="645" cy="645" rx="62" ry="22" transform="rotate(-25 645 645)" fill="#7C927F" opacity="0.7"/>
+  <circle cx="245" cy="285" r="44" fill="#E8B4BC"/><circle cx="245" cy="285" r="22" fill="#C07A84"/>
+  <circle cx="305" cy="235" r="32" fill="#F2D7D9"/>
+  <circle cx="645" cy="595" r="46" fill="#D8A1A8"/><circle cx="645" cy="595" r="22" fill="#C07A84"/>
+  <circle cx="585" cy="645" r="34" fill="#F2D7D9"/>
+</svg>

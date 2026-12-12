@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#F4E7DA"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="900" y2="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E5C787"/>
+      <stop offset="100%" stop-color="#9E7B3B"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1100" fill="url(#bg)"/>
+  <circle cx="450" cy="460" r="320" fill="#F2D7D9" opacity="0.35"/>
+  <!-- Draped Silk Curtains -->
+  <path d="M100 120 Q210 480 120 960 H260 Q280 500 220 120 Z" fill="#FFFDF9" opacity="0.85"/>
+  <path d="M800 120 Q690 480 780 960 H640 Q620 500 680 120 Z" fill="#FFFDF9" opacity="0.85"/>
+  <!-- Nikah Stage Arch -->
+  <path d="M180 960 V420 C180 250 320 160 450 115 C580 160 720 250 720 420 V960" stroke="url(#gold)" stroke-width="4" fill="#FAF4EC" fill-opacity="0.5"/>
+  <path d="M210 960 V430 C210 278 335 192 450 150 C565 192 690 278 690 430 V960" stroke="url(#gold)" stroke-width="1.5" stroke-dasharray="6 5" fill="none"/>
+  <!-- Cascading Floral Arch Garlands -->
+  <path d="M210 430 C260 275 350 190 450 150 C550 190 640 275 690 430" stroke="#7C927F" stroke-width="14" fill="none" opacity="0.75"/>
+  <g>
+    <circle cx="450" cy="150" r="32" fill="#E8B4BC"/><circle cx="450" cy="150" r="16" fill="#C07A84"/>
+    <circle cx="385" cy="175" r="24" fill="#F2D7D9"/><circle cx="515" cy="175" r="24" fill="#D8A1A8"/>
+    <circle cx="320" cy="222" r="22" fill="#D8A1A8"/><circle cx="580" cy="222" r="22" fill="#F2D7D9"/>
+    <circle cx="265" cy="285" r="20" fill="#E8B4BC"/><circle cx="635" cy="285" r="20" fill="#E8B4BC"/>
+    <circle cx="225" cy="360" r="18" fill="#F2D7D9"/><circle cx="675" cy="360" r="18" fill="#D8A1A8"/>
+  </g>
+  <!-- Nikah Divan & Brass Candleholders -->
+  <rect x="305" y="715" width="290" height="80" rx="22" fill="#FFFDF9" stroke="url(#gold)" stroke-width="2.5"/>
+  <rect x="330" y="695" width="240" height="28" rx="14" fill="#F2D7D9"/>
+  <line x1="250" y1="840" x2="250" y2="690" stroke="url(#gold)" stroke-width="5"/>
+  <circle cx="250" cy="678" r="10" fill="#FFE7A0"/>
+  <line x1="650" y1="840" x2="650" y2="690" stroke="url(#gold)" stroke-width="5"/>
+  <circle cx="650" cy="678" r="10" fill="#FFE7A0"/>
+  <!-- Foreground Floral Runner -->
+  <ellipse cx="450" cy="875" rx="240" ry="30" fill="#9CAF9E" opacity="0.5"/>
+  <circle cx="350" cy="875" r="20" fill="#F2D7D9"/><circle cx="410" cy="882" r="22" fill="#D8A1A8"/>
+  <circle cx="470" cy="875" r="24" fill="#C07A84"/><circle cx="535" cy="880" r="20" fill="#E8B4BC"/>
+</svg>

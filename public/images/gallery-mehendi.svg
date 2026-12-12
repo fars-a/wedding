@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF4EC"/>
+      <stop offset="100%" stop-color="#F2DFDC"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="900" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E5C787"/>
+      <stop offset="100%" stop-color="#A67C37"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="900" fill="url(#bg)"/>
+  <!-- Flowing Ivory Silk Drape -->
+  <path d="M0 540 Q320 450 900 580 V900 H0 Z" fill="#FFFDF9" opacity="0.75"/>
+  <!-- Stylized Bridal Hands with Intricate Mailanchi (Henna) -->
+  <g transform="translate(180 220)">
+    <path d="M120 480 L155 240 C160 185 185 170 198 188 L205 255 L218 145 C225 110 250 112 252 150 L252 255 L268 135 C276 105 300 110 298 150 L292 260 L315 175 C326 145 348 155 340 195 L318 320 C335 390 300 470 280 510 Z" fill="#E8C2A9" stroke="#D5A88D" stroke-width="2"/>
+    <!-- Henna Mandala & Paisley Motifs -->
+    <circle cx="242" cy="340" r="36" stroke="#7A2E3A" stroke-width="2.5" fill="none" opacity="0.85"/>
+    <circle cx="242" cy="340" r="22" stroke="#7A2E3A" stroke-width="2" stroke-dasharray="4 4" fill="none" opacity="0.85"/>
+    <circle cx="242" cy="340" r="8" fill="#7A2E3A" opacity="0.8"/>
+    <path d="M210 290 Q242 260 274 290" stroke="#7A2E3A" stroke-width="2" fill="none" opacity="0.8"/>
+    <path d="M190 420 Q242 455 295 420" stroke="#7A2E3A" stroke-width="2.5" fill="none" opacity="0.8"/>
+    <!-- Fingertip Henna Caps -->
+    <ellipse cx="235" cy="138" rx="9" ry="16" fill="#7A2E3A" opacity="0.78"/>
+    <ellipse cx="283" cy="132" rx="9" ry="16" fill="#7A2E3A" opacity="0.78"/>
+    <ellipse cx="328" cy="175" rx="8" ry="14" fill="#7A2E3A" opacity="0.78"/>
+    <!-- Champagne Gold Bangles -->
+    <ellipse cx="215" cy="485" rx="76" ry="14" transform="rotate(-10 215 485)" stroke="url(#gold)" stroke-width="7" fill="none"/>
+    <ellipse cx="212" cy="500" rx="78" ry="14" transform="rotate(-10 212 500)" stroke="url(#gold)" stroke-width="5" fill="none"/>
+  </g>
+  <!-- Kerala Mullappoo (Jasmine) Strand & Blush Roses -->
+  <g fill="#FFFDF9" stroke="#E6DDD0" stroke-width="1.2">
+    <circle cx="520" cy="590" r="14"/><circle cx="548" cy="575" r="15"/><circle cx="578" cy="565" r="15"/>
+    <circle cx="608" cy="572" r="14"/><circle cx="635" cy="585" r="15"/><circle cx="662" cy="605" r="14"/>
+  </g>
+  <circle cx="620" cy="485" r="48" fill="#E8B4BC"/><circle cx="620" cy="485" r="24" fill="#C07A84"/>
+  <circle cx="545" cy="525" r="34" fill="#F2D7D9"/><circle cx="680" cy="530" r="32" fill="#D8A1A8"/>
+  <ellipse cx="670" cy="450" rx="45" ry="16" transform="rotate(-25 670 450)" fill="#9CAF9E" opacity="0.75"/>
+</svg>

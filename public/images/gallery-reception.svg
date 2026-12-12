@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1050" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1050" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6E8DE"/>
+      <stop offset="55%" stop-color="#FAF3EB"/>
+      <stop offset="100%" stop-color="#EFE1D1"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="900" y2="1050" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E5C787"/>
+      <stop offset="100%" stop-color="#9E7B3B"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1050" fill="url(#bg)"/>
+  <!-- Twinkling Fairy Light Arcs -->
+  <path d="M0 150 Q450 260 900 150" stroke="#D4AF37" stroke-width="1.5" fill="none" opacity="0.6"/>
+  <path d="M0 230 Q450 350 900 230" stroke="#D4AF37" stroke-width="1.5" fill="none" opacity="0.5"/>
+  <g fill="#FFE8A3">
+    <circle cx="130" cy="182" r="7"/><circle cx="290" cy="212" r="8"/><circle cx="450" cy="222" r="9"/>
+    <circle cx="610" cy="212" r="8"/><circle cx="770" cy="182" r="7"/>
+    <circle cx="210" cy="285" r="7"/><circle cx="450" cy="310" r="8"/><circle cx="690" cy="285" r="7"/>
+  </g>
+  <!-- Banquet Table & Linen Cloth -->
+  <path d="M120 660 H780 L840 960 H60 Z" fill="#FFFDF9" stroke="#E5D5C3" stroke-width="2"/>
+  <!-- Gold Charger Plates -->
+  <ellipse cx="260" cy="790" rx="68" ry="26" fill="#FAF5EC" stroke="url(#gold)" stroke-width="3"/>
+  <ellipse cx="450" cy="835" rx="74" ry="28" fill="#FAF5EC" stroke="url(#gold)" stroke-width="3"/>
+  <ellipse cx="640" cy="790" rx="68" ry="26" fill="#FAF5EC" stroke="url(#gold)" stroke-width="3"/>
+  <!-- Centerpiece Floral Urn -->
+  <path d="M415 660 L430 570 H470 L485 660 Z" fill="url(#gold)"/>
+  <ellipse cx="450" cy="545" rx="145" ry="52" fill="#9CAF9E" opacity="0.6"/>
+  <circle cx="450" cy="515" r="38" fill="#E8B4BC"/><circle cx="450" cy="515" r="18" fill="#C07A84"/>
+  <circle cx="385" cy="535" r="30" fill="#F2D7D9"/><circle cx="515" cy="535" r="30" fill="#D8A1A8"/>
+  <circle cx="345" cy="555" r="22" fill="#D8A1A8"/><circle cx="555" cy="555" r="22" fill="#F2D7D9"/>
+  <!-- Taper Candles -->
+  <rect x="290" y="545" width="12" height="115" fill="#FFFDF9"/>
+  <ellipse cx="296" cy="534" rx="6" ry="12" fill="#FFE7A0"/>
+  <rect x="598" y="545" width="12" height="115" fill="#FFFDF9"/>
+  <ellipse cx="604" cy="534" rx="6" ry="12" fill="#FFE7A0"/>
+</svg>

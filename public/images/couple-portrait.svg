@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="55%" stop-color="#FAF3EA"/>
+      <stop offset="100%" stop-color="#F3E7DC"/>
+    </linearGradient>
+    <radialGradient id="washBlush" cx="50%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#F2D7D9" stop-opacity="0.7"/>
+      <stop offset="65%" stop-color="#E8B4BC" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#FAF7F2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="washSage" cx="25%" cy="75%" r="35%">
+      <stop offset="0%" stop-color="#9CAF9E" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#FAF7F2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="800" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E5C787"/>
+      <stop offset="50%" stop-color="#C5A059"/>
+      <stop offset="100%" stop-color="#9E7B3B"/>
+    </linearGradient>
+    <linearGradient id="gown" x1="250" y1="450" x2="460" y2="920" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="60%" stop-color="#F6EDE2"/>
+      <stop offset="100%" stop-color="#EAD8C5"/>
+    </linearGradient>
+    <linearGradient id="sherwani" x1="380" y1="420" x2="600" y2="920" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF5EC"/>
+      <stop offset="60%" stop-color="#EFE4D4"/>
+      <stop offset="100%" stop-color="#E1D0B8"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="400" cy="430" r="340" fill="url(#washBlush)"/>
+  <circle cx="200" cy="760" r="240" fill="url(#washSage)"/>
+  <circle cx="620" cy="260" r="190" fill="#E8B4BC" opacity="0.22" filter="url(#soft)"/>
+
+  <!-- Islamic Pointed Arch Frame -->
+  <path d="M120 930 V430 C120 260 260 155 400 105 C540 155 680 260 680 430 V930" stroke="url(#gold)" stroke-width="2.5" fill="none" opacity="0.8"/>
+  <path d="M138 930 V435 C138 278 270 180 400 132 C530 180 662 278 662 435 V930" stroke="url(#gold)" stroke-width="1" stroke-dasharray="6 6" fill="none" opacity="0.6"/>
+
+  <!-- Subtle Hanging Brass Lanterns -->
+  <g opacity="0.75">
+    <line x1="255" y1="185" x2="255" y2="255" stroke="url(#gold)" stroke-width="1.2"/>
+    <path d="M245 255 L265 255 L270 278 L255 294 L240 278 Z" fill="#F2D7A0" fill-opacity="0.45" stroke="url(#gold)" stroke-width="1.2"/>
+    <circle cx="255" cy="272" r="6" fill="#FFE7A0"/>
+    <line x1="545" y1="185" x2="545" y2="255" stroke="url(#gold)" stroke-width="1.2"/>
+    <path d="M535 255 L555 255 L560 278 L545 294 L530 278 Z" fill="#F2D7A0" fill-opacity="0.45" stroke="url(#gold)" stroke-width="1.2"/>
+    <circle cx="545" cy="272" r="6" fill="#FFE7A0"/>
+  </g>
+
+  <!-- Groom Silhouette (Right, traditional ivory sherwani & gold shawl) -->
+  <g>
+    <!-- Head & Hair -->
+    <ellipse cx="470" cy="365" rx="34" ry="42" fill="#E8C7B0"/>
+    <path d="M437 352 C437 320 504 316 504 352 C504 338 490 330 470 330 C450 330 437 340 437 352 Z" fill="#3B2A26"/>
+    <!-- Neck -->
+    <rect x="456" y="400" width="28" height="32" rx="10" fill="#DFB99F"/>
+    <!-- Sherwani Body -->
+    <path d="M398 442 C412 426 442 422 470 422 C498 422 532 428 548 448 L578 880 H382 L398 442 Z" fill="url(#sherwani)" stroke="#D9C5A9" stroke-width="1.5"/>
+    <!-- Mandarin Collar & Gold Zardozi Placket -->
+    <path d="M448 422 Q470 434 492 422 V442 Q470 452 448 442 Z" fill="#C5A059" opacity="0.7"/>
+    <line x1="470" y1="448" x2="470" y2="700" stroke="url(#gold)" stroke-width="2.5"/>
+    <circle cx="470" cy="480" r="3" fill="#C5A059"/>
+    <circle cx="470" cy="515" r="3" fill="#C5A059"/>
+    <circle cx="470" cy="550" r="3" fill="#C5A059"/>
+    <circle cx="470" cy="585" r="3" fill="#C5A059"/>
+    <!-- Draped Gold Kasavu Shawl -->
+    <path d="M412 438 C435 510 475 595 545 650 L558 765 C485 700 432 585 398 455 Z" fill="#FFFBF4" fill-opacity="0.88" stroke="url(#gold)" stroke-width="1.5"/>
+    <!-- Groom Blush Rose Garland Accent -->
+    <path d="M432 455 Q470 540 508 455" stroke="#8CA18E" stroke-width="3" fill="none"/>
+    <circle cx="452" cy="488" r="8" fill="#D8A1A8"/>
+    <circle cx="470" cy="500" r="9" fill="#F2D7D9"/>
+    <circle cx="488" cy="488" r="8" fill="#C07A84"/>
+  </g>
+
+  <!-- Bride Silhouette (Left, traditional Kerala Muslim bridal ensemble + Thattam + Mullappoo jasmine) -->
+  <g>
+    <!-- Flowing Gossamer Veil (Thattam) Back -->
+    <path d="M275 385 C235 450 212 630 205 880 H365 L350 420 Z" fill="#FFFDF9" fill-opacity="0.72" stroke="#E5C787" stroke-width="1.2"/>
+    <!-- Face in graceful three-quarter profile -->
+    <ellipse cx="322" cy="396" rx="30" ry="38" fill="#ECCBB5"/>
+    <!-- Headscarf / Thattam with Gold Zari Border -->
+    <path d="M286 392 C286 346 358 346 358 394 C358 370 338 358 322 358 C302 358 286 374 286 392 Z" fill="#FFFBF5" stroke="url(#gold)" stroke-width="2"/>
+    <!-- Kerala Jasmine (Mullappoo) Garland along Thattam -->
+    <g fill="#FFFDF9" stroke="#E8DFD1" stroke-width="0.8">
+      <circle cx="290" cy="384" r="5.5"/><circle cx="296" cy="373" r="6"/><circle cx="305" cy="364" r="6"/>
+      <circle cx="317" cy="359" r="6.5"/><circle cx="330" cy="360" r="6"/><circle cx="342" cy="366" r="6"/>
+      <circle cx="351" cy="376" r="5.5"/>
+    </g>
+    <!-- Maang Tikka / Netti Chutti -->
+    <circle cx="322" cy="367" r="4" fill="#D4AF37"/>
+    <!-- Bridal Dress -->
+    <path d="M278 446 C295 432 348 432 364 448 L415 880 H232 L278 446 Z" fill="url(#gown)" stroke="#E5C787" stroke-width="1.5"/>
+    <!-- Gold Kasavu & Blush Embroidery Border -->
+    <path d="M286 456 Q322 505 358 456" stroke="url(#gold)" stroke-width="2" fill="none"/>
+    <path d="M278 475 Q322 530 366 475" stroke="#D8A1A8" stroke-width="1.5" stroke-dasharray="3 4" fill="none"/>
+    <!-- Bridal Garland & Bouquet -->
+    <circle cx="320" cy="528" r="14" fill="#E8B4BC"/>
+    <circle cx="304" cy="538" r="12" fill="#D8A1A8"/>
+    <circle cx="336" cy="538" r="12" fill="#F2D7D9"/>
+    <circle cx="320" cy="548" r="11" fill="#C07A84"/>
+  </g>
+
+  <!-- Joined Hands / Subtle Gold Ring Accent -->
+  <ellipse cx="395" cy="645" rx="18" ry="12" fill="#E8C7B0"/>
+  <circle cx="392" cy="644" r="3.5" stroke="#D4AF37" stroke-width="1.8" fill="none"/>
+
+  <!-- Watercolor Floral Corner & Arch Wreaths -->
+  <!-- Top Arch Crest Flowers -->
+  <g transform="translate(400 120)">
+    <ellipse cx="-55" cy="18" rx="34" ry="14" transform="rotate(-22 -55 18)" fill="#9CAF9E" opacity="0.7"/>
+    <ellipse cx="55" cy="18" rx="34" ry="14" transform="rotate(22 55 18)" fill="#9CAF9E" opacity="0.7"/>
+    <ellipse cx="-85" cy="34" rx="26" ry="10" transform="rotate(-35 -85 34)" fill="#7C927F" opacity="0.55"/>
+    <ellipse cx="85" cy="34" rx="26" ry="10" transform="rotate(35 85 34)" fill="#7C927F" opacity="0.55"/>
+    <circle cx="0" cy="0" r="24" fill="#E8B4BC" opacity="0.9"/>
+    <circle cx="0" cy="0" r="14" fill="#C07A84" opacity="0.75"/>
+    <circle cx="-30" cy="10" r="18" fill="#F2D7D9"/>
+    <circle cx="30" cy="10" r="18" fill="#D8A1A8"/>
+    <circle cx="-14" cy="-14" r="10" fill="#FFFDF9" opacity="0.8"/>
+  </g>
+
+  <!-- Bottom Floral Meadow -->
+  <g transform="translate(400 885)">
+    <ellipse cx="-160" cy="10" rx="52" ry="18" transform="rotate(-18 -160 10)" fill="#9CAF9E" opacity="0.65"/>
+    <ellipse cx="160" cy="10" rx="52" ry="18" transform="rotate(18 160 10)" fill="#9CAF9E" opacity="0.65"/>
+    <ellipse cx="-95" cy="22" rx="44" ry="15" transform="rotate(12 -95 22)" fill="#7C927F" opacity="0.55"/>
+    <ellipse cx="95" cy="22" rx="44" ry="15" transform="rotate(-12 95 22)" fill="#7C927F" opacity="0.55"/>
+    <circle cx="-130" cy="8" r="26" fill="#F2D7D9"/>
+    <circle cx="-130" cy="8" r="14" fill="#D8A1A8"/>
+    <circle cx="-65" cy="16" r="22" fill="#E8B4BC"/>
+    <circle cx="0" cy="12" r="28" fill="#D8A1A8"/>
+    <circle cx="0" cy="12" r="15" fill="#C07A84"/>
+    <circle cx="65" cy="16" r="22" fill="#F2D7D9"/>
+    <circle cx="130" cy="8" r="26" fill="#E8B4BC"/>
+    <circle cx="130" cy="8" r="14" fill="#C07A84"/>
+    <circle cx="-32" cy="26" r="11" fill="#FFFDF9"/>
+    <circle cx="34" cy="26" r="11" fill="#FFFDF9"/>
+  </g>
+</svg>
